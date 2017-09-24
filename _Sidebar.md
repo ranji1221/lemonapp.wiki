@@ -9,3 +9,4 @@
 #### SystemLog Manager
 - [systemlog usage guide](https://github.com/ranji1221/lemonapp/wiki)
 --------------------
+![github](/res/drawable-hdpi/ic_launcher.png) 
