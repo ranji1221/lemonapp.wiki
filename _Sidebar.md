@@ -1,6 +1,6 @@
 #### Getting Started
 - install and init
-- API Docuemnt
+- api docuemnt
 ***
 #### Authorized Manager
 - views usage guide
@@ -8,3 +8,4 @@
 ***
 #### SystemLog Manager
 - systemlog usage guide
+***
