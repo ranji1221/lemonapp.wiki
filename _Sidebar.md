@@ -1,5 +1,4 @@
 #### Getting Started
 * Getting Started With Lemon
--  install and init
-** 
--  API Docuemnt
+ - install and init
+ - API Docuemnt
