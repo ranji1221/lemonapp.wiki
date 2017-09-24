@@ -3,9 +3,9 @@
 - [api docuemnt](https://github.com/ranji1221/lemonapp/wiki)
 ***
 #### Authorized Manager
-- [views usage guide]
-- [controller usage guide]
+- [views usage guide](https://github.com/ranji1221/lemonapp/wiki)
+- [controller usage guide](https://github.com/ranji1221/lemonapp/wiki)
 ***
 #### SystemLog Manager
-- [systemlog usage guide]
+- [systemlog usage guide](https://github.com/ranji1221/lemonapp/wiki)
 ***
