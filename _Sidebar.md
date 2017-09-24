@@ -3,8 +3,8 @@
 - API Docuemnt
 ***
 #### Authorized Manager
-- views authorized usage guide
-- controller authorized usage guide
+- views usage guide
+- controller usage guide
 ***
 #### SystemLog Manager
 - systemlog usage guide
