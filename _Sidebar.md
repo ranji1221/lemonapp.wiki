@@ -1,5 +1,5 @@
 #### Getting Started
-- [install and init](https://github.com/ranji1221/lemonapp/wiki)
+- [install and init](https://github.com/ranji1221/lemonapp/wiki/init)
 - [api docuemnt](https://github.com/ranji1221/lemonapp/wiki)
 --------------------
 #### Authorized Manager
